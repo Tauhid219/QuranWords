@@ -26,7 +26,13 @@
                         <p>Groups</p>
                     </a>
                 </li>
-                {{-- Publish menu will be added here --}}
+                <li class="nav-header">APP</li>
+                <li class="nav-item">
+                    <a href="{{ route('admin.publish.index') }}" class="nav-link {{ request()->routeIs('admin.publish.*') ? 'active' : '' }}">
+                        <i class="nav-icon fas fa-cloud-upload-alt"></i>
+                        <p>Publish</p>
+                    </a>
+                </li>
             </ul>
         </nav>
     </div>

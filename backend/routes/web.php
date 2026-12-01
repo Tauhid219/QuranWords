@@ -2,6 +2,7 @@
 
 use App\Http\Controllers\Admin\AuthController;
 use App\Http\Controllers\Admin\DashboardController;
+use App\Http\Controllers\Admin\PublishController;
 use App\Http\Controllers\Admin\WordController;
 use App\Http\Controllers\Admin\WordGroupController;
 use Illuminate\Support\Facades\Route;
@@ -25,5 +26,8 @@ Route::prefix('admin')->name('admin.')->group(function () {
         Route::resource('groups', WordGroupController::class);
 
         Route::resource('words', WordController::class)->except('show');
+
+        Route::get('publish', [PublishController::class, 'index'])->name('publish.index');
+        Route::post('publish', [PublishController::class, 'store'])->name('publish.store');
     });
 });
