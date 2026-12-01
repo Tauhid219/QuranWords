@@ -6,3 +6,9 @@ docs/*.docx
 .claude/settings.local.json
 Thumbs.db
 .DS_Store
+
+# Built APKs for testing
+releases/
+
+# Review sheets contain verbatim text from internal docs
+docs/words/*.xlsx
