@@ -2,6 +2,8 @@
 
 use App\Http\Controllers\Admin\AuthController;
 use App\Http\Controllers\Admin\DashboardController;
+use App\Http\Controllers\Admin\WordController;
+use App\Http\Controllers\Admin\WordGroupController;
 use Illuminate\Support\Facades\Route;
 
 Route::redirect('/', '/admin');
@@ -17,5 +19,11 @@ Route::prefix('admin')->name('admin.')->group(function () {
     Route::middleware('auth')->group(function () {
         Route::get('/', DashboardController::class)->name('dashboard');
         Route::post('logout', [AuthController::class, 'logout'])->name('logout');
+
+        Route::post('groups/reorder', [WordGroupController::class, 'reorder'])->name('groups.reorder');
+        Route::post('groups/{group}/words/reorder', [WordGroupController::class, 'reorderWords'])->name('groups.words.reorder');
+        Route::resource('groups', WordGroupController::class);
+
+        Route::resource('words', WordController::class)->except('show');
     });
 });

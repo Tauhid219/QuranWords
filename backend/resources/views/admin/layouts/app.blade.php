@@ -10,6 +10,15 @@
     <link rel="stylesheet" href="{{ asset('adminlte/plugins/fontawesome-free/css/all.min.css') }}">
     <link rel="stylesheet" href="{{ asset('adminlte/plugins/overlayScrollbars/css/OverlayScrollbars.min.css') }}">
     <link rel="stylesheet" href="{{ asset('adminlte/dist/css/adminlte.min.css') }}">
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Amiri:wght@400;700&family=Hind+Siliguri:wght@400;600&display=swap">
+    <style>
+        .arabic { font-family: 'Amiri', serif; direction: rtl; font-size: 1.6rem; line-height: 2.2; }
+        .arabic-input { font-family: 'Amiri', serif; direction: rtl; font-size: 1.4rem; }
+        textarea.arabic-input { line-height: 2; }
+        .bangla { font-family: 'Hind Siliguri', 'Source Sans Pro', sans-serif; }
+        .sortable-handle { cursor: grab; color: #adb5bd; }
+        .sortable-placeholder { background: #f4f6f9; border: 2px dashed #ced4da; height: 3.5rem; }
+    </style>
     @stack('styles')
 </head>
 <body class="hold-transition sidebar-mini layout-fixed">

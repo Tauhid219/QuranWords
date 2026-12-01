@@ -13,7 +13,20 @@
                         <p>Dashboard</p>
                     </a>
                 </li>
-                {{-- Words, Groups, Examples, Publish menus will be added here --}}
+                <li class="nav-header">CONTENT</li>
+                <li class="nav-item">
+                    <a href="{{ route('admin.words.index') }}" class="nav-link {{ request()->routeIs('admin.words.*') ? 'active' : '' }}">
+                        <i class="nav-icon fas fa-book-open"></i>
+                        <p>Words</p>
+                    </a>
+                </li>
+                <li class="nav-item">
+                    <a href="{{ route('admin.groups.index') }}" class="nav-link {{ request()->routeIs('admin.groups.*') ? 'active' : '' }}">
+                        <i class="nav-icon fas fa-layer-group"></i>
+                        <p>Groups</p>
+                    </a>
+                </li>
+                {{-- Publish menu will be added here --}}
             </ul>
         </nav>
     </div>
