@@ -1,0 +1,8 @@
+# Internal documents (not for the public repo)
+docs/*.docx
+
+# Local editor / tool settings
+.vscode/
+.claude/settings.local.json
+Thumbs.db
+.DS_Store
